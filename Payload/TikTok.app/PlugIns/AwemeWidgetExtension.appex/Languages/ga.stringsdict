@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>48aab37c</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@format_key@</string>
+		<key>format_key</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>few</key>
+			<string>Amhairc</string>
+			<key>many</key>
+			<string>Amhairc</string>
+			<key>one</key>
+			<string>Amharc</string>
+			<key>other</key>
+			<string>Amhairc</string>
+			<key>two</key>
+			<string>Amhairc</string>
+		</dict>
+	</dict>
+	<key>ae4a6b17</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@format_key@</string>
+		<key>format_key</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>few</key>
+			<string>Tráchtanna</string>
+			<key>many</key>
+			<string>Tráchtanna</string>
+			<key>one</key>
+			<string>Trácht</string>
+			<key>other</key>
+			<string>Tráchtanna</string>
+			<key>two</key>
+			<string>Tráchtanna</string>
+		</dict>
+	</dict>
+	<key>f22c01a9</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@format_key@</string>
+		<key>format_key</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>few</key>
+			<string>'Is maith liom'</string>
+			<key>many</key>
+			<string>'Is maith liom'</string>
+			<key>one</key>
+			<string>'Is maith liom'</string>
+			<key>other</key>
+			<string>'Is maith liom'</string>
+			<key>two</key>
+			<string>'Is maith liom'</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

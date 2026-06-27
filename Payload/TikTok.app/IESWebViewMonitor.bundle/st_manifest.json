@@ -1,0 +1,311 @@
+{
+  "enabled": true,
+  "events": {
+    "_st_common": {
+      "behavior": {
+        "when": {
+          "=spark_container_name": [
+            "spark",
+            "Spark"
+          ]
+        }
+      },
+      "props": {
+        "common_bid": "=page_bid",
+        "common_container_name": "=spark_container_name",
+        "common_display": "=view_is_attached_to_window",
+        "common_engine_type": "=view_engine_type",
+        "common_engine_ver": "=view_engine_ver",
+        "common_is_lynx_lite": "=spark_lynx_is_lite",
+        "common_native_page": "=view_native_impl_name",
+        "common_page_id": "=page_id",
+        "common_pid": "=page_pid",
+        "common_scene": "=spark_scene",
+        "common_schema": "=spark_schema",
+        "common_sdk_ver": "=sdk_version",
+        "common_url": "=page_url",
+        "common_use_preload": "=spark_use_preload",
+        "common_view_reused": "=view_is_reused"
+      },
+      "required": [
+        "common_bid",
+        "common_container_name",
+        "common_display",
+        "common_engine_type",
+        "common_sdk_ver",
+        "common_schema"
+      ]
+    },
+    "_st_lynx_perf": {
+      "behavior": {
+        "when": {
+          "=view_engine_type": "lynx"
+        }
+      },
+      "props": {
+        "l_ath": "=lynx_view_attached_to_window-spark_start",
+        "l_ath_fcp": "=lynx_setup_draw_end-lynx_view_attached_to_window",
+        "l_cl": "=lynx_setup_create_lynx_end-lynx_setup_create_lynx_start",
+        "l_dc": "=lynx_setup_decode_end-lynx_setup_decode_start",
+        "l_fcp": "=lynx_setup_draw_end-spark_prepare_template_start-&l_lte2ath",
+        "l_fcp_l": "=lynx_setup_draw_end-lynx_setup_load_template_start-&l_lte2ath",
+        "l_fcp_t": "=lynx_setup_draw_end-spark_start-&l_lte2ath",
+        "l_fjs": "=lynx_setup_load_app_start-spark_start-&l_lte2ath",
+        "l_fjs_r": "=lynx_setup_load_app_start-spark_start-&l_lte2ath",
+        "l_fmp": "=max(lynx_setup_draw_end,lynx_update_draw_end)-lynx_setup_load_template_start",
+        "l_fmp_a": "=lynx_update_draw_end-spark_prepare_template_start",
+        "l_fmp_l": "=max(lynx_setup_draw_end,lynx=_update_draw_end)-lynx_setup_load_template_start",
+        "l_fmp_la": "=lynx_update_draw_end-lynx_setup_load_template_start",
+        "l_fmp_t": "=max(lynx_setup_draw_end,lynx_update_draw_end)-spark_start",
+        "l_fmp_ta": "=lynx_update_draw_end-spark_start",
+        "l_fr": "=lynx_setup_load_template_start-spark_start",
+        "l_la": "=lynx_setup_load_template_end-lynx_setup_load_template_start",
+        "l_lc": "=lynx_setup_load_core_end-lynx_setup_load_core_start",
+        "l_le": "=lynx_setup_lepus_execute_end-lynx_setup_lepus_execute_start",
+        "l_lt": "=lynx_setup_load_template_end-lynx_setup_load_template_start",
+        "l_lte2ath": "=max(lynx_view_attached_to_window-lynx_setup_load_template_end,0)",
+        "l_rtr": "=lynx_page_runtime_ready-spark_start-&l_lte2ath",
+        "l_scv": "=lynx_setup_create_vdom_end-lynx_setup_create_vdom_start",
+        "l_sd": "=lynx_setup_dispatch_end-lynx_setup_dispatch_start",
+        "l_sdd": "=lynx_setup_draw_end-lynx_setup_ui_operation_flush_end",
+        "l_set": "=lynx_page_setup-spark_start-&l_lte2ath",
+        "l_sl": "=lynx_setup_layout_end-lynx_setup_layout_start",
+        "l_stl": "=max(spark_prepare_engine_load_end,spark_prepare_template_end)-lynx_update_set_state_trigger",
+        "l_suof": "=lynx_setup_ui_operation_flush_end-lynx_setup_ui_operation_flush_start",
+        "l_tp": "=lynx_page_show_end-spark_start",
+        "l_tti": "=max(lynx_setup_draw_end,lynx_setup_load_app_end)-spark_prepare_template_start-&l_lte2ath",
+        "l_tti_l": "=max(lynx_setup_draw_end,lynx_setup_load_app_end)-lynx_setup_load_template_start-&l_lte2ath",
+        "l_tti_t": "=max(lynx_setup_draw_end,lynx_setup_load_app_end)-spark_start-&l_lte2ath",
+        "l_ucv": "=lynx_update_create_vdom_end-lynx_update_create_vdom_start",
+        "l_ud": "=lynx_update_draw_end-lynx_update_set_state_trigger",
+        "l_udd": "=lynx_update_draw_end-lynx_update_ui_operation_flush_end",
+        "l_udp": "=lynx_update_dispatch_end-lynx_update_dispatch_start",
+        "l_ull": "=lynx_update_layout_end-lynx_update_layout_start",
+        "l_up": "=lynx_page_update-spark_start",
+        "l_uuof": "=lynx_update_ui_operation_flush_end-lynx_update_ui_operation_flush_start",
+        "l_wud": "=lynx_update_set_state_trigger-lynx_setup_load_app_end"
+      },
+      "required": [
+        "l_fcp",
+        "l_fcp_l",
+        "l_fcp_t",
+        "l_fjs",
+        "l_fjs_r",
+        "l_fr",
+        "l_tp"
+      ]
+    },
+    "_st_resource_common": {
+      "behavior": {
+        "when": {
+          "=spark_container_name": [
+            "spark",
+            "Spark"
+          ]
+        }
+      },
+      "props": {
+        "_res_bundle": "=resource_gecko_bundle",
+        "_res_cdn_cache": "=resource_cdn_cache",
+        "_res_channel": "=resource_gecko_channel",
+        "_res_fetchers": "=resource_fetcher_list",
+        "_res_from": "=resource_res_from",
+        "_res_is_memory": "=resource_is_memory",
+        "_res_preload": "=resource_res_is_preload",
+        "_res_state": "=resource_res_state",
+        "r_cdn_dns": "=resource_cdn_detail_dns",
+        "r_cdn_inner": "=resource_cdn_detail_inner",
+        "r_cdn_proxy": "=resource_cdn_detail_proxy",
+        "r_cdn_rtt": "=resource_cdn_detail_rtt",
+        "r_cdn_send": "=resource_cdn_detail_send",
+        "r_cdn_ssl": "=resource_cdn_detail_ssl",
+        "r_cdn_tcp": "=resource_cdn_detail_tcp",
+        "r_cdn_ttfb": "=resource_cdn_detail_ttfp",
+        "r_mrbl": "=resource_buildin_end-resource_buildin_start",
+        "r_mrcl": "=resource_cdn_end-resource_cdn_start",
+        "r_mrclc": "=resource_cdn_cache_end-resource_cdn_cache_start",
+        "r_mrclt": "=resource_cdn_load_end-resource_cdn_load_start",
+        "r_mrgl": "=resource_gecko_end-resource_gecko_start",
+        "r_mrglf": "=resource_gecko_load_end-resource_gecko_load_start",
+        "r_mrglu": "=resource_gecko_update_end-resource_gecko_update_start",
+        "r_mri": "=resource_init_end-resource_init_start",
+        "r_mrl": "=resource_end-resource_start",
+        "r_mrl_b": "=resource_build_in_end-resource_build_in_start",
+        "r_mrl_c": "=&r_mrcl",
+        "r_mrl_cc": "=&r_mrclc",
+        "r_mrl_g": "=&r_mrgl",
+        "r_mrl_p": "=resource_pia_end-resource_pia_start",
+        "r_mrml": "=resource_memory_end-resource_memory_start",
+        "r_rlt": "=resource_rl_end-resource_rl_start",
+        "r_stream": "=resource_stream",
+        "r_ttp": "=resource_ttp_end-resource_ttp_start",
+        "r_ttp_c": "=resource_ttp_cdn_end-resource_ttp_cdn_start",
+        "r_ttpi": "=resource_ttp_init_end-resource_ttp_init_start"
+      }
+    },
+    "_st_spark_common": {
+      "behavior": {
+        "when": {
+          "=spark_container_name": [
+            "spark",
+            "Spark"
+          ]
+        }
+      },
+      "props": {
+        "c_bwt": "=max(spark_prepare_template_start-spark_prepare_component_end,0)",
+        "c_ccs": "=max(spark_prepare_component_start-spark_start,0)",
+        "c_cct": "=max(spark_prepare_engine_load_end-spark_start,0)",
+        "c_cst": "=max(spark_prepare_outside_container_end-spark_start,0)",
+        "c_ctl": "=&c_pels-&c_bwt",
+        "c_gt": "=max(spark_prepare_global_props_end-spark_prepare_global_props_start,0)",
+        "c_init_l": "=max(spark_container_init_end,spark_prepare_init_data_end,spark_prepare_component_end)-spark_start",
+        "c_it": "=max(spark_parse_schema_end,spark_prepare_outside_container_end,spark_prepare_component_end)-spark_start",
+        "c_jt": "=max(spark_prepare_jsb_end-spark_prepare_jsb_start,0)",
+        "c_pct": "=max(spark_prepare_component_end-spark_prepare_component_start,0)",
+        "c_pels": "=max(spark_prepare_engine_load_start-spark_start,0)",
+        "c_pi": "=max(spark_prepare_plugin_end-spark_prepare_plugin_start,0)",
+        "c_pmt": "=max(spark_prepare_template_end-spark_prepare_template_start,0)",
+        "c_pps": "=max(spark_prepare_plugin_start-spark_start,0)",
+        "c_ps": "=max(spark_parse_schema_end-spark_parse_schema_start,0)",
+        "c_pss": "=max(spark_parse_schema_start-spark_start,0)",
+        "c_pt": "=max(spark_prepare_outside_container_start-spark_start,0)",
+        "c_pts": "=max(spark_prepare_template_start-spark_start,0)",
+        "c_rmt": "=max(spark_prepare_engine_load_end-spark_prepare_engine_load_start,0)",
+        "c_shgpo": "=max(spark_ssm_handle_global_post_end-spark_ssm_handle_global_post_start,0)",
+        "c_shgpos": "=max(spark_ssm_handle_global_post_start-spark_start,0)",
+        "c_shgpr": "=max(spark_ssm_handle_global_pre_end-spark_ssm_handle_global_pre_start,0)",
+        "c_shgprs": "=max(spark_ssm_handle_global_pre_start-spark_start,0)",
+        "c_shn": "=max(spark_ssm_handle_normal_end-spark_ssm_handle_normal_start,0)",
+        "c_shnps": "=max(spark_ssm_handle_normal_start-spark_start,0)"
+      }
+    },
+    "_st_spark_lynx_common": {
+      "behavior": {
+        "when": {
+          "=spark_container_name": [
+            "spark",
+            "Spark"
+          ],
+          "=view_engine_type": "lynx"
+        }
+      },
+      "props": {
+        "_lpf_timing": "=spark_lynx_prefetch_trigger_timing",
+        "_lpf_version": "=spark_lynx_prefetch_version",
+        "c_lpf_cps": "=spark_lynx_prefetch_call_prefetch_start-spark_start",
+        "c_lpf_fr3": "=spark_lynx_prefetch_fr3-spark_start",
+        "c_lpf_lps": "=spark_lynx_prefetch_load_prefetch_start-spark_start",
+        "c_lpf_ppe": "=spark_lynx_prefetch_load_prefetch_start-spark_start",
+        "c_lpf_pps": "=spark_lynx_prefetch_page_prefetch_start-spark_start",
+        "c_lpf_ris": "=spark_lynx_prefetch_runtime_init_start-spark_start"
+      }
+    },
+    "_st_user_common": {
+      "behavior": {
+        "when": {
+          "1": "1"
+        }
+      },
+      "props": {
+        "fbjs": "=user_fbjs-spark_start",
+        "u_areq": "=user_after_api_request-user_before_api_request",
+        "u_bjs_t": "=user_first_biz_js-spark_start",
+        "u_breq": "=user_before_api_request-user_first_biz_js",
+        "u_bzl": "=user.actual_fmp-user_first_biz_js",
+        "u_dtl": "=user_actual_fmp-user_after_api_request",
+        "u_fjs": "=user_first_biz_js-user_firstjs"
+      }
+    },
+    "_st_web_perf": {
+      "behavior": {
+        "when": {
+          "=view_engine_type": "web"
+        }
+      },
+      "props": {
+        "w_ath": "=web_view_attached-spark_start",
+        "w_dce": "=web_timing_dom_content_loaded_event_end-web_timing_start",
+        "w_dcl": "=web_timing_dom_content_loaded_event_start-web_timing_start",
+        "w_dcl_t": "=web_timing_dom_content_loaded_event_start-spark_start",
+        "w_djs": "=web_timing_dom_content_loaded_event_end-web_timing_dom_interactive",
+        "w_dns": "=web_timing_domain_lookup_end-web_timing_domain_lookup_start",
+        "w_dp": "=web_timing_dom_interactive-web_timing_response_end",
+        "w_fcp": "=web_timing_fcp-web_timing_start",
+        "w_fcp_t": "=web_timing_fcp-spark_start",
+        "w_fjs": "=user_firstjs-spark_start",
+        "w_fmp": "=web_timing_fmp-web_timing_start",
+        "w_fmp_a": "=user_fmp-web_timing_start",
+        "w_fmp_t": "=web_timing_fmp-spark_start",
+        "w_fmp_ta": "=user_fmp-spark_start",
+        "w_fr": "=web_first_res_end-spark_start",
+        "w_ld": "=web_timing_load_event_start-web_timing_start",
+        "w_lds": "=web_timing_start-web_view_load_url",
+        "w_nst": "=web_timing_start-spark_start",
+        "w_pcs": "=web_timing_dom_complete-web_timing_dom_interactive",
+        "w_pspf": "=web_view_page_finished-web_view_page_started",
+        "w_rd": "=web_timing_load_event_start-web_timing_dom_content_loaded_event_end",
+        "w_rdy": "=web_timing_dom_interactive-web_timing_start",
+        "w_req": "=web_timing_response_start-web_timing_request_start",
+        "w_res": "=web_timing_response_end-web_timing_response_start",
+        "w_tcp": "=web_timing_connect_end-web_timing_connect_start",
+        "w_tcp_s": {
+          "$else": 0,
+          "$if": {
+            "=web_timing_secure_connection_start": {
+              "$lt": 0
+            }
+          },
+          "$then": "=web_timing_connect_end-web_timing_secure_connection_start"
+        },
+        "w_tp": "=web_view_show_end-spark_start",
+        "w_ttfb": "=web_timing_response_start-web_timing_start"
+      },
+      "required": [
+        "w_tp",
+        "w_fmp",
+        "w_fmp_t",
+        "w_fcp",
+        "w_fcp_t",
+        "w_fr"
+      ]
+    },
+    "bd_hybrid_monitor_tracing_default": {
+      "behavior": {
+        "ignore_null": true,
+        "perf_stat": true,
+        "sampling": 1,
+        "when": {
+          "=view_engine_type": [
+            "web",
+            "lynx"
+          ]
+        }
+      },
+      "props_extends": [
+        "_st_common",
+        "_st_spark_common",
+        "_st_spark_lynx_common",
+        "_st_resource_common",
+        "_st_web_perf",
+        "_st_lynx_perf"
+      ]
+    },
+    "bd_hybrid_monitor_tracing_overview": {
+      "behavior": {
+        "ignore_null": true,
+        "sampling": 1,
+        "when": {
+          "=view_engine_type": [
+            "web",
+            "lynx"
+          ]
+        }
+      },
+      "props_extends": [
+        "bd_hybrid_monitor_tracing_default"
+      ]
+    }
+  },
+  "version": 2
+}

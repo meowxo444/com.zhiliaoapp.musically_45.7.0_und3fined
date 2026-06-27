@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>48aab37c</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@format_key@</string>
+		<key>format_key</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>few</key>
+			<string>Ogledi</string>
+			<key>one</key>
+			<string>Ogled</string>
+			<key>other</key>
+			<string>Ogledov</string>
+			<key>two</key>
+			<string>Ogleda</string>
+		</dict>
+	</dict>
+	<key>ae4a6b17</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@format_key@</string>
+		<key>format_key</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>few</key>
+			<string>Komentarji</string>
+			<key>one</key>
+			<string>Komentar</string>
+			<key>other</key>
+			<string>Komentarjev</string>
+			<key>two</key>
+			<string>Komentarja</string>
+		</dict>
+	</dict>
+	<key>f22c01a9</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@format_key@</string>
+		<key>format_key</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>few</key>
+			<string>Všečki</string>
+			<key>one</key>
+			<string>Všeček</string>
+			<key>other</key>
+			<string>Všečkov</string>
+			<key>two</key>
+			<string>Všečka</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

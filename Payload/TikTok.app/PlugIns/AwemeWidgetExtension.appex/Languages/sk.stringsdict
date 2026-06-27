@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>48aab37c</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@format_key@</string>
+		<key>format_key</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>few</key>
+			<string>Zobrazenia</string>
+			<key>many</key>
+			<string>Zobrazení</string>
+			<key>one</key>
+			<string>Zobrazenie</string>
+			<key>other</key>
+			<string>Zobrazení</string>
+		</dict>
+	</dict>
+	<key>ae4a6b17</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@format_key@</string>
+		<key>format_key</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>few</key>
+			<string>Komentáre</string>
+			<key>many</key>
+			<string>Komentárov</string>
+			<key>one</key>
+			<string>Komentár</string>
+			<key>other</key>
+			<string>Komentárov</string>
+		</dict>
+	</dict>
+	<key>f22c01a9</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@format_key@</string>
+		<key>format_key</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>few</key>
+			<string>Lajky</string>
+			<key>many</key>
+			<string>Lajkov</string>
+			<key>one</key>
+			<string>Lajk</string>
+			<key>other</key>
+			<string>Lajkov</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

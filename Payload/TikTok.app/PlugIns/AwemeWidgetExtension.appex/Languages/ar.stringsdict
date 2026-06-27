@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>48aab37c</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@format_key@</string>
+		<key>format_key</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>few</key>
+			<string>مشاهدات</string>
+			<key>many</key>
+			<string>مشاهدات</string>
+			<key>one</key>
+			<string>مشاهدة</string>
+			<key>other</key>
+			<string>مشاهدات</string>
+			<key>two</key>
+			<string>مشاهدتان</string>
+			<key>zero</key>
+			<string>مشاهدة</string>
+		</dict>
+	</dict>
+	<key>ae4a6b17</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@format_key@</string>
+		<key>format_key</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>few</key>
+			<string>تعليقات</string>
+			<key>many</key>
+			<string>تعليقات</string>
+			<key>one</key>
+			<string>تعليق</string>
+			<key>other</key>
+			<string>تعليقات</string>
+			<key>two</key>
+			<string>تعليقان</string>
+			<key>zero</key>
+			<string>تعليق</string>
+		</dict>
+	</dict>
+	<key>f22c01a9</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@format_key@</string>
+		<key>format_key</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>few</key>
+			<string>تسجيلات إعجاب</string>
+			<key>many</key>
+			<string>تسجيلات إعجاب</string>
+			<key>one</key>
+			<string>تسجيل إعجاب</string>
+			<key>other</key>
+			<string>تسجيلات إعجاب</string>
+			<key>two</key>
+			<string>تسجيلان إعجاب</string>
+			<key>zero</key>
+			<string>تسجيل إعجاب</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>SinfPaths</key>
+	<array>
+		<string>SC_Info/TikTok.sinf</string>
+	</array>
+	<key>SinfReplicationPaths</key>
+	<array>
+		<string>Frameworks/AAAASingularity.framework/SC_Info/AAAASingularity.sinf</string>
+		<string>Frameworks/AAWEBootChecker.framework/SC_Info/AAWEBootChecker.sinf</string>
+		<string>Frameworks/AAWELaunchTracker.framework/SC_Info/AAWELaunchTracker.sinf</string>
+		<string>Frameworks/BDLRepairer.framework/SC_Info/BDLRepairer.sinf</string>
+		<string>Frameworks/MusicallyCore.framework/SC_Info/MusicallyCore.sinf</string>
+		<string>Frameworks/OMSDK_Bytedance1.framework/SC_Info/OMSDK_Bytedance1.sinf</string>
+		<string>Frameworks/SCSDKCoreKit.framework/SC_Info/SCSDKCoreKit.sinf</string>
+		<string>Frameworks/SCSDKCreativeKit.framework/SC_Info/SCSDKCreativeKit.sinf</string>
+		<string>Frameworks/SpotifyLogin.framework/SC_Info/SpotifyLogin.sinf</string>
+		<string>Frameworks/TTFFmpeg.framework/SC_Info/TTFFmpeg.sinf</string>
+		<string>Frameworks/TTPOrbuService.framework/SC_Info/TTPOrbuService.sinf</string>
+		<string>Frameworks/WCDBSQLCipherFrameworkA.framework/SC_Info/WCDBSQLCipherFrameworkA.sinf</string>
+		<string>Frameworks/boringssl.framework/SC_Info/boringssl.sinf</string>
+		<string>Frameworks/bytevc1enc.framework/SC_Info/bytevc1enc.sinf</string>
+		<string>Frameworks/crypto.framework/SC_Info/crypto.sinf</string>
+		<string>Frameworks/ffmpeg_dashdec.framework/SC_Info/ffmpeg_dashdec.sinf</string>
+		<string>Frameworks/libvcn.framework/SC_Info/libvcn.sinf</string>
+		<string>PlugIns/AWEVideoWidget.appex/SC_Info/AWEVideoWidget.sinf</string>
+		<string>PlugIns/AwemeBroadcastExtension.appex/SC_Info/AwemeBroadcastExtension.sinf</string>
+		<string>PlugIns/AwemeNotificationService.appex/SC_Info/AwemeNotificationService.sinf</string>
+		<string>PlugIns/AwemeShareExtension.appex/SC_Info/AwemeShareExtension.sinf</string>
+		<string>PlugIns/AwemeWidgetExtension.appex/SC_Info/AwemeWidgetExtension.sinf</string>
+		<string>PlugIns/TikTokIntentExtension.appex/SC_Info/TikTokIntentExtension.sinf</string>
+		<string>PlugIns/TikTokMessageExtension.appex/SC_Info/TikTokMessageExtension.sinf</string>
+		<string>PlugIns/WalletAuthExtension.appex/SC_Info/WalletAuthExtension.sinf</string>
+		<string>PlugIns/WalletShareExtension.appex/SC_Info/WalletShareExtension.sinf</string>
+		<string>SC_Info/TikTok.sinf</string>
+	</array>
+</dict>
+</plist>

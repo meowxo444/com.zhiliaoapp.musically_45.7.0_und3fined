@@ -1,0 +1,178 @@
+{
+  "type": "container",
+  "id": "container",
+  "containerType": "native",
+  "layout": {
+    "width": "match_parent",
+    "height": "match_parent",
+    "anchor": {
+      "top": 0.0,
+      "leading": 0.0
+    }
+  },
+  "events": [
+    {
+      "type": "onShow",
+      "actions": [
+        {
+          "action": "track",
+          "eventName": "livesdk_goody_bag_show",
+          "params": {
+            "common": [
+              "anchor_id",
+              "room_id",
+              "enter_from_merge",
+              "enter_method",
+              "user_id",
+              "scene"
+            ],
+            "business": {
+              "goody_bag_id": "{{goodyBagId}}",
+              "goody_bag_type": "{{goodyBagBiz}}",
+              "set_coin": "{{totalCoins}}",
+              "set_winner": "{{winnerHeadcount}}",
+              "set_countdown_min": "{{countDownMinutes}}",
+              "set_join_method": "{{participateMethod}}",
+              "left_countdown_s": "{{remainSecondTotal}}",
+              "data_from": "{{dataFrom}}",
+              "set_fans_club_level": "{{participateThreshold}}",
+              "is_anchor": "{{isAnchor}}",
+              "follow_status": "{{followStatus}}",
+              "online_watch_users": "{{onlineWatchUsers}}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "onTap",
+      "actions": [
+        {
+          "action": "performAction",
+          "name": "openSchema",
+          "params": {
+            "time_diff": "{{timeDiff}}",
+            "open_at": "{{openTimestamp}}",
+            "anchor_avatar": "{{anchorAvatar}}",
+            "goody_bag_biz": "{{goodyBagBiz}}",
+            "goody_bag_id": "{{goodyBagId}}",
+            "total_coins": "{{totalCoins}}",
+            "participate_threshold_type": "{{participateThresholdType}}",
+            "participate_threshold_fans_level": "{{participateThreshold}}",
+            "participate_method": "{{participateMethod}}",
+            "participate_method_content": "{{participateMethodContent}}",
+            "winner_headcount": "{{winnerHeadcount}}",
+            "count_down_minutes": "{{countDownMinutes}}",
+            "click_short_touch_time": "{{clickShortTouchTime}}",
+            "comment_closed": "{{chatDisable}}",
+            "url": "aweme://webcast_lynxview_popup?__live_platform__=webcast&bdhm_bid=tiktok_live_revenue_goody_bag&container_bg_color=transparent&disable_bounces=1&enter_from=goody_bag&enter_from_merge=camera&height=976rpx&hide_status_bar=1&landscape_gravity=end&landscape_screen_size_as_portrait=1&landscape_transition_animation=end&live_type=video_live&radius=12px&status_bar_height=47.000000&trait_mode=light&url=https%3A%2F%2Flf16-gecko-source.tiktokcdn.com%2Fobj%2Fbyte-gurd-source-sg%2Ftiktok%2Ffe%2Flive%2Ftiktok_live_revenue_goody_bag%2Fpages%2Fwaiting-open%2Ftemplate.js&use_forest=1&use_ui_orientation=1&need_sec_link=1",
+            "anchor_id": "{{anchorId}}",
+            "is_anchor": "{{isAnchor}}",
+            "room_id": "{{roomId}}",
+            "sec_anchor_id": "{{secAnchorId}}",
+            "sec_user_id": "{{secUserId}}",
+            "user_id": "{{userId}}"
+          }
+        },
+        {
+          "action": "track",
+          "eventName": "livesdk_goody_bag_click",
+          "params": {
+            "common": [
+              "anchor_id",
+              "user_id",
+              "room_id",
+              "enter_from_merge",
+              "enter_method",
+              "scene"
+            ],
+            "business": {
+              "goody_bag_id": "{{goodyBagId}}",
+              "goody_bag_type": "{{goodyBagBiz}}",
+              "set_coin": "{{totalCoins}}",
+              "set_winner": "{{winnerHeadcount}}",
+              "set_countdown_min": "{{countDownMinutes}}",
+              "set_join_method": "{{participateMethod}}",
+              "left_countdown_s": "{{remainSecondTotal}}",
+              "set_fans_club_level": "{{thresholdValue}}",
+              "is_anchor": "{{isAnchor}}",
+              "follow_status": "{{followStatus}}",
+              "online_watch_users": "{{onlineWatchUsers}}"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "cornerRadius": 8,
+  "backgroundColor": "#33333380",
+  "children": [
+    {
+      "type": "Lottie",
+      "layout": {
+        "width": "match_parent",
+        "height": "match_parent",
+        "anchor": {
+          "top": 0.0,
+          "leading": 0.0
+        }
+      },
+      "isHidden": "{{isEnterHidden}}",
+      "lottieFolderName": "{{enterLottieFolderName}}",
+      "lottieJsonName": "{{enterLottieJsonName}}",
+      "lottieLoopAnimation": false,
+      "lottiePlay": true
+    },
+    {
+      "type": "Lottie",
+      "layout": {
+        "width": "match_parent",
+        "height": "match_parent",
+        "anchor": {
+          "top": 0.0,
+          "leading": 0.0
+        }
+      },
+      "isHidden": "{{isExitHidden}}",
+      "lottieFolderName": "{{exitLottieFolderName}}",
+      "lottieJsonName": "{{exitLottieJsonName}}",
+      "lottieLoopAnimation": false,
+      "lottiePlay": true
+    },
+    {
+      "type": "View",
+      "layout": {
+        "width": 30.8,
+        "height": 9.8,
+        "anchor": {
+          "bottom": 0.0,
+          "centerX": "parent"
+        }
+      },
+      "isHidden": "{{isTimerHidden}}",
+      "children": [
+        {
+          "type": "Text",
+          "layout": {
+            "height": 10.0,
+            "width": 35.0,
+            "anchor": {
+              "bottom": 0.0,
+              "centerX": "parent"
+            }
+          },
+          "label": "{{countdownText}}",
+          "foregroundColor": "#FFFFFF",
+          "backgroundColor": "#00000080",
+          "textAlignment": "center",
+          "lineLimit": 1,
+          "cornerRadius": 5,
+          "font": {
+            "size": 8.4,
+            "name": "ProximaNova-Regular"
+          }
+        }
+      ]
+    }
+  ]
+}

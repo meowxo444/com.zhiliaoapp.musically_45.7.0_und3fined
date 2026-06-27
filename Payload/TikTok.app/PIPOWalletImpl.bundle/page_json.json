@@ -1,0 +1,132 @@
+{
+    "header": {
+        "card_id": "cardid9",
+        "card_type": "nav",
+        "card_margin": {},
+        "background": {
+            "background_color": {
+                "tux": "TUXColorUIPageGrouped1"
+            },
+        },
+        "card_data": "{\"spacing\":\"20\",\"padding\":{\"left\":\"12\",\"right\":\"12\"},\"start_actions\":[{\"action_type\":\"icon_nav\",\"icon\":{\"icon_name\":\"IconChevronLeftOffsetLTR\",\"width\":\"24\",\"height\":\"24\",\"click_action\":{\"action_type\":4,\"close_content\":{\"close_type\":1}}}}]}"
+    },
+    "main_style": {
+        "background": {
+            "background_color": {
+                "tux": "TUXColorUIPageGrouped1"
+                 
+            }
+        },
+        "enable_refresh": 1,
+        "theme":"normal",
+        "status_bar":"normal",
+        "navgivation_bar":"normal"
+    },
+    "sections": [
+        {
+            "section_id": "section_guide",
+            "card_list": [
+                {
+                    "card_id": "cardid1",
+                    "card_type": "guide",
+                    "height": "198",
+                    "card_margin": {
+                        "left": "12",
+                        "right": "12",
+                        "top": "12",
+                        "bottom": "12"
+                    },
+                    "background": {
+                        "background_color": {
+                            "tux": "TUXColorUIShapeNeutral4"
+                        },
+                        "corner": {
+                            "corner": 12
+                        }
+                    },
+                    "card_data": ""
+                },
+                {
+                    "card_id": "cardid2",
+                    "card_type": "guide",
+                    "height": "128",
+                    "card_margin": {
+                        "left": "12",
+                        "right": "12",
+                        "top": "12",
+                        "bottom": "12"
+                    },
+                    "background": {
+                        "background_color": {
+                            "tux": "TUXColorUIShapeNeutral4"
+                        },
+                        "corner": {
+                            "corner": 12
+                        }
+                    },
+                    "card_data": ""
+                },
+                {
+                    "card_id": "cardid3",
+                    "card_type": "guide",
+                    "height": "198",
+                    "card_margin": {
+                        "left": "12",
+                        "right": "12",
+                        "top": "12",
+                        "bottom": "12"
+                    },
+                    "background": {
+                        "background_color": {
+                            "tux": "TUXColorUIShapeNeutral4"
+                        },
+                        "corner": {
+                            "corner": 12
+                        }
+                    },
+                    "card_data": ""
+                },
+                {
+                    "card_id": "cardid4",
+                    "card_type": "guide",
+                    "height": "25",
+                    "card_margin": {
+                        "left": "12",
+                        "right": "12",
+                        "top": "12",
+                        "bottom": "12"
+                    },
+                    "background": {
+                        "background_color": {
+                            "tux": "TUXColorUIShapeNeutral4"
+                        },
+                        "corner": {
+                            "corner": 12
+                        }
+                    },
+                    "card_data": ""
+                },
+                {
+                    "card_id": "cardid5",
+                    "card_type": "guide",
+                    "height": "208",
+                    "card_margin": {
+                        "left": "12",
+                        "right": "12",
+                        "top": "12",
+                        "bottom": "12"
+                    },
+                    "background": {
+                        "background_color": {
+                            "tux": "TUXColorUIShapeNeutral4"
+                        },
+                        "corner": {
+                            "corner": 12
+                        }
+                    },
+                    "card_data": ""
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "TTMinis_payments_button_appStore": ["Musically"],
+    "TTMinis_payments_button_tiktokWebsite": ["Musically"],
+    "TTMinis_webCharge_modal_button_primary": ["Musically"],
+    "TTMinis_webCharge_modal_headline": ["Musically"],
+    "TTMinis_webCharge_modal_bodyText": ["Musically"],
+    "ttlive_iosGuideToWebV3_profile_banner_desc": ["Musically"],
+    "ttlive_iosGuideToWebV3_profile_banner_btn": ["Musically"],
+    "ttlive_iosPlcUpdate_recharge_notice_btn": ["Musically", "MusicallyUS"],
+    "ttlive_iosPlcUpdate_recharge_notice_desc": ["Musically", "MusicallyUS"],
+    "ttlive_iosPlcUpdate_recharge_notice_title": ["Musically", "MusicallyUS"],
+    "ttlive_iosGuideToWeb_liveBanner_modal_title": ["Musically", "MusicallyUS"],
+    "ttlive_iosGuideToWeb_liveBanner_modal_desc": ["Musically", "MusicallyUS"],
+    "ttlive_iosGuideToWeb_liveBanner_modal_tryBtn": ["Musically", "MusicallyUS"],
+    "ttlive_iosGuideToWeb_guidance_desc": ["Musically", "MusicallyUS"],
+    "ttlive_iosGuideToWeb_guidance_edgeDesc": ["Musically", "MusicallyUS"],
+    "ttlive_iosGuideToWebV3_optionB_saveDesc": ["Musically", "MusicallyUS"],
+    "livecampaign_ttlPP_rechargePanel_banner_countdown1": ["Musically", "MusicallyUS"],
+    "livecampaign_ttlPP_rechargePanel_banner_countdown2": ["Musically", "MusicallyUS"]
+}

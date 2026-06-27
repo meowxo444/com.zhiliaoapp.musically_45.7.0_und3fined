@@ -1,0 +1,16 @@
+{
+  "config": [
+    {
+      "id": "should_run",
+      "filters": [
+        {
+          "name": "store_region",
+          "operator": "in",
+          "value": "DE",
+          "result": "run"
+        }
+      ],
+      "fallback_result": "not_run"
+    }
+  ]
+}

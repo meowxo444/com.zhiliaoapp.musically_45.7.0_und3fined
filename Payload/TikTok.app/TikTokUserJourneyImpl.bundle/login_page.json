@@ -1,0 +1,41 @@
+{
+  "config": [
+    {
+      "id": "panel_ui_style",
+      "filters": [
+          {
+            "name": "logic",
+            "result": "revamp",
+            "sub_filters": [
+              [
+                {
+                  "name": "nuj_revamp_us_eu_enable",
+                  "operator": "in",
+                  "value": "1"
+                },
+                {
+                  "name": "device_check_result",
+                  "value": "2",
+                  "operator": "not_in"
+                }
+              ]
+            ]
+          }
+      ],
+      "fallback_result": "online"
+    },
+    {
+      "id": "phone_email_ui_style",
+      "filters": [
+          {
+            "name": "nuj_revamp_us_eu_enable",
+            "operator": "in",
+            "value": "1",
+            "result": "revamp"
+          }
+      ],
+      "fallback_result": "online"
+    }
+  ]
+}
+

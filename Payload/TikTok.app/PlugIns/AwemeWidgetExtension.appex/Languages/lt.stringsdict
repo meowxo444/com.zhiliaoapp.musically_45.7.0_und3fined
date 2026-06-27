@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>48aab37c</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@format_key@</string>
+		<key>format_key</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>few</key>
+			<string>peržiūras</string>
+			<key>many</key>
+			<string>peržiūrų</string>
+			<key>one</key>
+			<string>peržiūrą</string>
+			<key>other</key>
+			<string>peržiūras (-ų)</string>
+		</dict>
+	</dict>
+	<key>ae4a6b17</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@format_key@</string>
+		<key>format_key</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>few</key>
+			<string>komentarus</string>
+			<key>many</key>
+			<string>komentarų</string>
+			<key>one</key>
+			<string>komentarą</string>
+			<key>other</key>
+			<string>komentarus (-ų)</string>
+		</dict>
+	</dict>
+	<key>f22c01a9</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@format_key@</string>
+		<key>format_key</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>few</key>
+			<string>patiktukus</string>
+			<key>many</key>
+			<string>patiktukų</string>
+			<key>one</key>
+			<string>patiktuką</string>
+			<key>other</key>
+			<string>patiktukus (-ų)</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

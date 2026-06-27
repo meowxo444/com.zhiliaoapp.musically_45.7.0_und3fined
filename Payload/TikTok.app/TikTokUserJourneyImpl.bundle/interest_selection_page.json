@@ -1,0 +1,104 @@
+{
+  "config": [
+    {
+      "id": "page_style",
+      "filters": [
+        {
+          "name": "one_row_interest_selection_ab",
+          "operator": "in",
+          "value": "row_1,br_1,eu_1,us_1",
+          "result": "one_row_interest_selection_v1"
+        },
+        {
+          "name": "one_row_interest_selection_ab",
+          "operator": "in",
+          "value": "br_2,eu_2,us_2",
+          "result": "one_row_interest_selection_v2"
+        },
+        {
+          "name": "one_row_interest_selection_ab",
+          "operator": "==",
+          "value": "us_3",
+          "result": "one_row_interest_selection_v3"
+        },
+        {
+          "name": "nuj_revamp_client_ab",
+          "operator": "in",
+          "value": "0",
+          "result": "online"
+        },
+        {
+          "name": "nuj_revamp_client_ab",
+          "operator": "in",
+          "value": "1",
+          "result": "revamp_v1"
+        },
+        {
+          "name": "nuj_revamp_client_ab",
+          "operator": "in",
+          "value": "2",
+          "result": "revamp_v2"
+        },
+        {
+          "name": "nuj_revamp_client_ab",
+          "operator": "in",
+          "value": "3",
+          "result": "revamp_v3"
+        }
+      ],
+      "fallback_result": "online"
+    },
+    {
+      "id": "top_icon_style",
+      "filters": [
+        {
+          "name": "coin_nuj_revamp_client_ab",
+          "operator": "==",
+          "value": "1",
+          "result": "coin"
+        }
+      ],
+      "fallback_result": "revamp"
+    },
+    {
+      "id": "skip_button_style",
+      "filters": [
+        {
+          "name": "one_row_interest_selection_ab",
+          "operator": "in",
+          "value": "br_1,eu_1,us_1,br_2,eu_2,us_2,us_3",
+          "result": "bottom"
+        }
+      ],
+      "fallback_result": "no"
+    },
+    {
+      "id": "need_show_selected_tag_num",
+      "fallback_result": "true"
+    },
+    {
+      "id": "text_alignment_style",
+      "filters": [
+        {
+          "name": "one_row_interest_selection_ab",
+          "operator": "==",
+          "value": "row_1",
+          "result": "center"
+        },
+        {
+          "name": "one_row_interest_selection_ab",
+          "operator": "in",
+          "value": "br_1,eu_1,us_1,br_2,eu_2,us_2,us_3",
+          "result": "left"
+        },
+        {
+          "name": "nuj_revamp_client_ab",
+          "operator": "in",
+          "value": "3",
+          "result": "center"
+        }
+      ],
+      "fallback_result": "left"
+    }
+  ]
+}

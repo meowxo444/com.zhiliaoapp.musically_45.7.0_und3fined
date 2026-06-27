@@ -1,0 +1,946 @@
+{
+    "layout_linkmic_float_7_fov_opti": {
+        "effect_fps": 15,
+        "res_cap_height": 640,
+        "res_cap_width": 480,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 200,
+            "width": 240,
+            "fps": 15,
+            "height": 240
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 240,
+        "simulcast": {
+            "mode": "dual",
+            "effect_fps": 15,
+            "res_cap_height": 640,
+            "res_cap_width": 480,
+            "config": [
+                {
+                    "bitrate_kbps": 220,
+                    "res_effect_width": 248,
+                    "fps": 15,
+                    "name": "big",
+                    "width": 248,
+                    "res_effect_height": 248,
+                    "height": 248
+                },
+                {
+                    "bitrate_kbps": 160,
+                    "res_effect_width": 176,
+                    "width": 176,
+                    "fps": 15,
+                    "name": "normal",
+                    "res_effect_height": 176,
+                    "height": 176
+                }
+            ]
+        },
+        "android_cap_fps_min": 15,
+        "res_effect_height": 240
+    },
+    "layout_grid_land_half": {
+        "effect_fps": 15,
+        "res_cap_height": 1280,
+        "res_cap_width": 720,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 840,
+            "width": 720,
+            "fps": 15,
+            "height": 360
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 720,
+        "android_cap_fps_min": 15,
+        "res_effect_height": 360
+    },
+    "layout_link_cross_aux_landspace_2": {
+        "effect_fps": 15,
+        "res_cap_height": 640,
+        "res_cap_width": 480,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 320,
+            "fps": 15,
+            "width": 360,
+            "height": 240
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 360,
+        "android_cap_fps_min": 15,
+        "res_effect_height": 240
+    },
+    "layout_linkmic_panel_4_main": {
+        "effect_fps": 15,
+        "res_cap_height": 640,
+        "res_cap_width": 480,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 900,
+            "width": 480,
+            "fps": 15,
+            "height": 640
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 480,
+        "android_cap_fps_min": 15,
+        "res_effect_height": 640
+    },
+    "layout_linkmic_panel_5_fov_opti": {
+        "effect_fps": 15,
+        "res_cap_height": 640,
+        "res_cap_width": 480,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 300,
+            "width": 240,
+            "fps": 15,
+            "height": 320
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 240,
+        "simulcast": {
+            "mode": "dual",
+            "effect_fps": 15,
+            "res_cap_height": 640,
+            "res_cap_width": 480,
+            "config": [
+                {
+                    "bitrate_kbps": 660,
+                    "res_effect_width": 360,
+                    "name": "big",
+                    "width": 360,
+                    "fps": 15,
+                    "res_effect_height": 480,
+                    "height": 480
+                },
+                {
+                    "bitrate_kbps": 300,
+                    "res_effect_width": 240,
+                    "width": 240,
+                    "fps": 15,
+                    "name": "normal",
+                    "res_effect_height": 320,
+                    "height": 320
+                }
+            ]
+        },
+        "android_cap_fps_min": 15,
+        "res_effect_height": 320
+    },
+    "layout_linkmic_grid_half": {
+        "effect_fps": 15,
+        "res_cap_height": 640,
+        "res_cap_width": 480,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 800,
+            "width": 360,
+            "fps": 15,
+            "height": 640
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 360,
+        "simulcast": {
+            "mode": "dual",
+            "effect_fps": 15,
+            "res_cap_height": 1280,
+            "res_cap_width": 720,
+            "config": [
+                {
+                    "bitrate_kbps": 1200,
+                    "res_effect_width": 540,
+                    "width": 540,
+                    "fps": 15,
+                    "name": "big",
+                    "res_effect_height": 960,
+                    "height": 960
+                },
+                {
+                    "bitrate_kbps": 800,
+                    "res_effect_width": 360,
+                    "name": "normal",
+                    "width": 360,
+                    "fps": 15,
+                    "res_effect_height": 640,
+                    "height": 640
+                }
+            ]
+        },
+        "android_cap_fps_min": 15,
+        "res_effect_height": 640
+    },
+    "layout_link_cross_float_other": {
+        "effect_fps": 15,
+        "res_cap_height": 640,
+        "res_cap_width": 480,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 300,
+            "width": 240,
+            "fps": 15,
+            "height": 320
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 240,
+        "simulcast": {
+            "mode": "dual",
+            "effect_fps": 15,
+            "res_cap_height": 640,
+            "res_cap_width": 480,
+            "config": [
+                {
+                    "bitrate_kbps": 660,
+                    "res_effect_width": 360,
+                    "width": 360,
+                    "fps": 15,
+                    "name": "big",
+                    "res_effect_height": 480,
+                    "height": 480
+                },
+                {
+                    "bitrate_kbps": 300,
+                    "res_effect_width": 240,
+                    "name": "normal",
+                    "width": 240,
+                    "fps": 15,
+                    "res_effect_height": 320,
+                    "height": 320
+                }
+            ]
+        },
+        "android_cap_fps_min": 15,
+        "res_effect_height": 320
+    },
+    "layout_linkmic_panel_7": {
+        "effect_fps": 15,
+        "res_cap_height": 640,
+        "res_cap_width": 480,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 200,
+            "width": 240,
+            "fps": 15,
+            "height": 240
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 240,
+        "simulcast": {
+            "mode": "dual",
+            "effect_fps": 15,
+            "res_cap_height": 640,
+            "res_cap_width": 480,
+            "config": [
+                {
+                    "bitrate_kbps": 220,
+                    "res_effect_width": 248,
+                    "fps": 15,
+                    "name": "big",
+                    "width": 248,
+                    "res_effect_height": 248,
+                    "height": 248
+                },
+                {
+                    "bitrate_kbps": 160,
+                    "res_effect_width": 176,
+                    "width": 176,
+                    "fps": 15,
+                    "name": "normal",
+                    "res_effect_height": 176,
+                    "height": 176
+                }
+            ]
+        },
+        "android_cap_fps_min": 15,
+        "res_effect_height": 240
+    },
+    "layout_linkmic_panel_main": {
+        "effect_fps": 15,
+        "res_cap_height": 1280,
+        "res_cap_width": 720,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 1340,
+            "width": 576,
+            "fps": 15,
+            "height": 1024
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 576,
+        "simulcast": {
+            "mode": "single",
+            "effect_fps": 15,
+            "res_cap_height": 1280,
+            "res_cap_width": 720,
+            "config": [
+                {
+                    "bitrate_kbps": 2000,
+                    "res_effect_width": 720,
+                    "width": 720,
+                    "fps": 15,
+                    "name": "big",
+                    "res_effect_height": 1280,
+                    "height": 1280
+                },
+                {
+                    "bitrate_kbps": 1200,
+                    "res_effect_width": 576,
+                    "name": "normal",
+                    "width": 576,
+                    "fps": 15,
+                    "res_effect_height": 1024,
+                    "height": 1024
+                }
+            ]
+        },
+        "android_cap_fps_min": 15,
+        "res_effect_height": 1024
+    },
+    "layout_linkmic_float_full": {
+        "effect_fps": 15,
+        "720p": {
+            "effect_fps": 15,
+            "res_cap_height": 1280,
+            "res_cap_width": 720,
+            "rtc_video_param_server_define": {
+                "bitrate_kbps": 2000,
+                "width": 720,
+                "fps": 15,
+                "height": 1280
+            },
+            "android_cap_fps_max": 15,
+            "res_effect_width": 720,
+            "android_cap_fps_min": 15,
+            "res_effect_height": 1280
+        },
+        "res_cap_height": 1920,
+        "res_cap_width": 1080,
+        "576p": {
+            "effect_fps": 15,
+            "res_cap_height": 1280,
+            "res_cap_width": 720,
+            "rtc_video_param_server_define": {
+                "bitrate_kbps": 1340,
+                "width": 576,
+                "fps": 15,
+                "height": 1024
+            },
+            "android_cap_fps_max": 15,
+            "res_effect_width": 576,
+            "android_cap_fps_min": 15,
+            "res_effect_height": 1024
+        },
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 3000,
+            "width": 1080,
+            "fps": 15,
+            "height": 1920
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 1080,
+        "simulcast": {
+            "mode": "single",
+            "effect_fps": 15,
+            "res_cap_height": 1920,
+            "res_cap_width": 1080,
+            "config": [
+                {
+                    "bitrate_kbps": 3000,
+                    "res_effect_width": 1080,
+                    "name": "big",
+                    "width": 1080,
+                    "fps": 15,
+                    "res_effect_height": 1920,
+                    "height": 1920
+                },
+                {
+                    "bitrate_kbps": 2000,
+                    "res_effect_width": 720,
+                    "fps": 15,
+                    "name": "normal",
+                    "width": 720,
+                    "res_effect_height": 1280,
+                    "height": 1280
+                }
+            ]
+        },
+        "android_cap_fps_min": 15,
+        "res_effect_height": 1920,
+        "480p": {
+            "effect_fps": 15,
+            "res_cap_height": 1280,
+            "res_cap_width": 720,
+            "rtc_video_param_server_define": {
+                "bitrate_kbps": 1050,
+                "width": 480,
+                "fps": 15,
+                "height": 864
+            },
+            "android_cap_fps_max": 15,
+            "res_effect_width": 480,
+            "android_cap_fps_min": 15,
+            "res_effect_height": 864
+        }
+    },
+    "co_host_pre_join_config": {
+        "effect_fps": -1,
+        "res_cap_height": -1,
+        "res_cap_width": -1,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 800,
+            "fps": 15,
+            "width": 360,
+            "height": 640
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": -1,
+        "android_cap_fps_min": 15,
+        "res_effect_height": -1
+    },
+    "layout_linkmic_grid_enlarge_6_max": {
+        "effect_fps": 15,
+        "res_cap_height": 640,
+        "res_cap_width": 480,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 800,
+            "width": 480,
+            "fps": 15,
+            "height": 480
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 480,
+        "android_cap_fps_min": 15,
+        "res_effect_height": 480
+    },
+    "layout_link_cross_aux_portrait_3": {
+        "effect_fps": 15,
+        "res_cap_height": 640,
+        "res_cap_width": 480,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 200,
+            "width": 256,
+            "fps": 15,
+            "height": 228
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 256,
+        "android_cap_fps_min": 15,
+        "res_effect_height": 228
+    },
+    "layout_linkmic_panel_5": {
+        "effect_fps": 15,
+        "res_cap_height": 640,
+        "res_cap_width": 480,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 300,
+            "width": 240,
+            "fps": 15,
+            "height": 320
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 240,
+        "simulcast": {
+            "mode": "dual",
+            "effect_fps": 15,
+            "res_cap_height": 640,
+            "res_cap_width": 480,
+            "config": [
+                {
+                    "bitrate_kbps": 660,
+                    "res_effect_width": 360,
+                    "width": 360,
+                    "fps": 15,
+                    "name": "big",
+                    "res_effect_height": 480,
+                    "height": 480
+                },
+                {
+                    "bitrate_kbps": 300,
+                    "res_effect_width": 240,
+                    "width": 240,
+                    "fps": 15,
+                    "name": "normal",
+                    "res_effect_height": 320,
+                    "height": 320
+                }
+            ]
+        },
+        "android_cap_fps_min": 15,
+        "res_effect_height": 320
+    },
+    "layout_link_cross_aux_portrait_4": {
+        "effect_fps": 15,
+        "res_cap_height": 640,
+        "res_cap_width": 480,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 180,
+            "width": 256,
+            "fps": 15,
+            "height": 170
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 256,
+        "android_cap_fps_min": 15,
+        "res_effect_height": 170
+    },
+    "layout_link_cross_float_full": {
+        "effect_fps": 15,
+        "res_cap_height": 1280,
+        "res_cap_width": 720,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 1630,
+            "width": 720,
+            "fps": 15,
+            "height": 1024
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 720,
+        "simulcast": {
+            "mode": "single",
+            "effect_fps": 15,
+            "res_cap_height": 1920,
+            "res_cap_width": 1080,
+            "config": [
+                {
+                    "bitrate_kbps": 2570,
+                    "res_effect_width": 1080,
+                    "name": "big",
+                    "width": 1080,
+                    "fps": 15,
+                    "res_effect_height": 1536,
+                    "height": 1536
+                },
+                {
+                    "bitrate_kbps": 1630,
+                    "res_effect_width": 720,
+                    "name": "normal",
+                    "width": 720,
+                    "fps": 15,
+                    "res_effect_height": 1024,
+                    "height": 1024
+                }
+            ]
+        },
+        "android_cap_fps_min": 15,
+        "res_effect_height": 1024
+    },
+    "layout_linkmic_panel_7_fov_opti": {
+        "effect_fps": 15,
+        "res_cap_height": 640,
+        "res_cap_width": 480,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 200,
+            "width": 240,
+            "fps": 15,
+            "height": 240
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 240,
+        "simulcast": {
+            "mode": "dual",
+            "effect_fps": 15,
+            "res_cap_height": 640,
+            "res_cap_width": 480,
+            "config": [
+                {
+                    "bitrate_kbps": 220,
+                    "res_effect_width": 248,
+                    "width": 248,
+                    "fps": 15,
+                    "name": "big",
+                    "res_effect_height": 248,
+                    "height": 248
+                },
+                {
+                    "bitrate_kbps": 160,
+                    "res_effect_width": 176,
+                    "name": "normal",
+                    "width": 176,
+                    "fps": 15,
+                    "res_effect_height": 176,
+                    "height": 176
+                }
+            ]
+        },
+        "android_cap_fps_min": 15,
+        "res_effect_height": 240
+    },
+    "layout_linkmic_grid_9_fov_opti": {
+        "effect_fps": 15,
+        "res_cap_height": 640,
+        "res_cap_width": 480,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 200,
+            "fps": 15,
+            "width": 240,
+            "height": 240
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 240,
+        "simulcast": {
+            "mode": "dual",
+            "effect_fps": 15,
+            "res_cap_height": 640,
+            "res_cap_width": 480,
+            "config": [
+                {
+                    "bitrate_kbps": 500,
+                    "res_effect_width": 360,
+                    "fps": 15,
+                    "name": "big",
+                    "width": 360,
+                    "res_effect_height": 360,
+                    "height": 360
+                },
+                {
+                    "bitrate_kbps": 200,
+                    "res_effect_width": 240,
+                    "fps": 15,
+                    "name": "normal",
+                    "width": 240,
+                    "res_effect_height": 240,
+                    "height": 240
+                }
+            ]
+        },
+        "android_cap_fps_min": 15,
+        "res_effect_height": 240
+    },
+    "layout_link_cross_grid_1": {
+        "effect_fps": 15,
+        "res_cap_height": 1280,
+        "res_cap_width": 720,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 2000,
+            "width": 720,
+            "fps": 15,
+            "height": 1280
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 720,
+        "android_cap_fps_min": 15,
+        "res_effect_height": 1280
+    },
+    "layout_linkmic_grid_6_fov_opti": {
+        "effect_fps": 15,
+        "res_cap_height": 640,
+        "res_cap_width": 480,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 300,
+            "width": 240,
+            "fps": 15,
+            "height": 320
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 240,
+        "simulcast": {
+            "mode": "dual",
+            "effect_fps": 15,
+            "res_cap_height": 640,
+            "res_cap_width": 480,
+            "config": [
+                {
+                    "bitrate_kbps": 660,
+                    "res_effect_width": 360,
+                    "width": 360,
+                    "fps": 15,
+                    "name": "big",
+                    "res_effect_height": 480,
+                    "height": 480
+                },
+                {
+                    "bitrate_kbps": 300,
+                    "res_effect_width": 240,
+                    "name": "normal",
+                    "width": 240,
+                    "fps": 15,
+                    "res_effect_height": 320,
+                    "height": 320
+                }
+            ]
+        },
+        "android_cap_fps_min": 15,
+        "res_effect_height": 320
+    },
+    "layout_linkmic_grid_16": {
+        "effect_fps": 15,
+        "res_cap_height": 320,
+        "res_cap_width": 240,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 160,
+            "width": 176,
+            "fps": 15,
+            "height": 160
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 176,
+        "simulcast": {
+            "mode": "dual",
+            "effect_fps": 15,
+            "res_cap_height": 640,
+            "res_cap_width": 480,
+            "config": [
+                {
+                    "bitrate_kbps": 260,
+                    "res_effect_width": 280,
+                    "width": 280,
+                    "fps": 15,
+                    "name": "big",
+                    "res_effect_height": 248,
+                    "height": 248
+                },
+                {
+                    "bitrate_kbps": 160,
+                    "res_effect_width": 176,
+                    "width": 176,
+                    "fps": 15,
+                    "name": "normal",
+                    "res_effect_height": 160,
+                    "height": 160
+                }
+            ]
+        },
+        "android_cap_fps_min": 15,
+        "res_effect_height": 160
+    },
+    "layout_linkmic_grid_4": {
+        "effect_fps": 15,
+        "res_cap_height": 640,
+        "res_cap_width": 480,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 420,
+            "width": 360,
+            "fps": 15,
+            "height": 320
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 360,
+        "simulcast": {
+            "mode": "dual",
+            "effect_fps": 15,
+            "res_cap_height": 640,
+            "res_cap_width": 480,
+            "config": [
+                {
+                    "bitrate_kbps": 740,
+                    "res_effect_width": 480,
+                    "name": "big",
+                    "width": 480,
+                    "fps": 15,
+                    "res_effect_height": 426,
+                    "height": 426
+                },
+                {
+                    "bitrate_kbps": 420,
+                    "res_effect_width": 360,
+                    "width": 360,
+                    "fps": 15,
+                    "name": "normal",
+                    "res_effect_height": 320,
+                    "height": 320
+                }
+            ]
+        },
+        "android_cap_fps_min": 15,
+        "res_effect_height": 320
+    },
+    "layout_link_cross_grid_4": {
+        "effect_fps": 15,
+        "res_cap_height": 640,
+        "res_cap_width": 480,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 500,
+            "width": 360,
+            "fps": 15,
+            "height": 320
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 360,
+        "simulcast": {
+            "mode": "dual",
+            "effect_fps": 15,
+            "res_cap_height": 640,
+            "res_cap_width": 480,
+            "config": [
+                {
+                    "bitrate_kbps": 740,
+                    "res_effect_width": 480,
+                    "fps": 15,
+                    "name": "big",
+                    "width": 480,
+                    "res_effect_height": 426,
+                    "height": 426
+                },
+                {
+                    "bitrate_kbps": 420,
+                    "res_effect_width": 360,
+                    "width": 360,
+                    "fps": 15,
+                    "name": "normal",
+                    "res_effect_height": 320,
+                    "height": 320
+                }
+            ]
+        },
+        "android_cap_fps_min": 15,
+        "res_effect_height": 320
+    },
+    "layout_link_cross_grid_2": {
+        "effect_fps": 15,
+        "res_cap_height": 640,
+        "res_cap_width": 480,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 800,
+            "width": 360,
+            "fps": 15,
+            "height": 640
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 360,
+        "simulcast": {
+            "mode": "dual",
+            "effect_fps": 15,
+            "res_cap_height": 1280,
+            "res_cap_width": 720,
+            "config": [
+                {
+                    "bitrate_kbps": 1200,
+                    "res_effect_width": 540,
+                    "width": 540,
+                    "fps": 15,
+                    "name": "big",
+                    "res_effect_height": 960,
+                    "height": 960
+                },
+                {
+                    "bitrate_kbps": 800,
+                    "res_effect_width": 360,
+                    "fps": 15,
+                    "name": "normal",
+                    "width": 360,
+                    "res_effect_height": 640,
+                    "height": 640
+                }
+            ]
+        },
+        "android_cap_fps_min": 15,
+        "res_effect_height": 640
+    },
+    "layout_linkmic_float_7": {
+        "effect_fps": 15,
+        "res_cap_height": 640,
+        "res_cap_width": 480,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 200,
+            "width": 240,
+            "fps": 15,
+            "height": 240
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 240,
+        "simulcast": {
+            "mode": "dual",
+            "effect_fps": 15,
+            "res_cap_height": 640,
+            "res_cap_width": 480,
+            "config": [
+                {
+                    "bitrate_kbps": 220,
+                    "res_effect_width": 248,
+                    "width": 248,
+                    "fps": 15,
+                    "name": "big",
+                    "res_effect_height": 248,
+                    "height": 248
+                },
+                {
+                    "bitrate_kbps": 160,
+                    "res_effect_width": 176,
+                    "name": "normal",
+                    "width": 176,
+                    "fps": 15,
+                    "res_effect_height": 176,
+                    "height": 176
+                }
+            ]
+        },
+        "android_cap_fps_min": 15,
+        "res_effect_height": 240
+    },
+    "layout_linkmic_grid_9": {
+        "effect_fps": 15,
+        "res_cap_height": 640,
+        "res_cap_width": 480,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 200,
+            "width": 240,
+            "fps": 15,
+            "height": 240
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 240,
+        "simulcast": {
+            "mode": "dual",
+            "effect_fps": 15,
+            "res_cap_height": 640,
+            "res_cap_width": 480,
+            "config": [
+                {
+                    "bitrate_kbps": 500,
+                    "res_effect_width": 360,
+                    "name": "big",
+                    "width": 360,
+                    "fps": 15,
+                    "res_effect_height": 360,
+                    "height": 360
+                },
+                {
+                    "bitrate_kbps": 200,
+                    "res_effect_width": 240,
+                    "name": "normal",
+                    "width": 240,
+                    "fps": 15,
+                    "res_effect_height": 240,
+                    "height": 240
+                }
+            ]
+        },
+        "android_cap_fps_min": 15,
+        "res_effect_height": 240
+    },
+    "layout_linkmic_grid_6": {
+        "effect_fps": 15,
+        "res_cap_height": 640,
+        "res_cap_width": 480,
+        "rtc_video_param_server_define": {
+            "bitrate_kbps": 300,
+            "fps": 15,
+            "width": 240,
+            "height": 320
+        },
+        "android_cap_fps_max": 15,
+        "res_effect_width": 240,
+        "simulcast": {
+            "mode": "dual",
+            "effect_fps": 15,
+            "res_cap_height": 640,
+            "res_cap_width": 480,
+            "config": [
+                {
+                    "bitrate_kbps": 660,
+                    "res_effect_width": 360,
+                    "fps": 15,
+                    "name": "big",
+                    "width": 360,
+                    "res_effect_height": 480,
+                    "height": 480
+                },
+                {
+                    "bitrate_kbps": 300,
+                    "res_effect_width": 240,
+                    "name": "normal",
+                    "width": 240,
+                    "fps": 15,
+                    "res_effect_height": 320,
+                    "height": 320
+                }
+            ]
+        },
+        "android_cap_fps_min": 15,
+        "res_effect_height": 320
+    }
+}

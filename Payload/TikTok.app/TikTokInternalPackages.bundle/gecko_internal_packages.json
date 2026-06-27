@@ -1,0 +1,65 @@
+{
+    "fe_tiktok_ecommerce_search_transfer.zip": {
+        "channel": "fe_tiktok_ecommerce_search_transfer",
+        "package_id": 412293816,
+        "file_type": 0,
+        "data_access_policy": 1,
+        "cd_time": 1721563217
+    },
+    "search-web-inapp.zip": {
+        "channel": "search-web-inapp",
+        "package_id": 433117311,
+        "file_type": 0,
+        "data_access_policy": 1,
+        "cd_time": 1721563217
+    },
+    "tiktok_ecom_hybrid_mall.zip": {
+        "channel": "tiktok_ecom_hybrid_mall",
+        "package_id": 436853392,
+        "file_type": 0,
+        "data_access_policy": 1,
+        "cd_time": 1752028826
+    },
+    "tiktok_promote_pia_next.zip": {
+        "channel": "tiktok_promote_pia_next",
+        "package_id": 448374855,
+        "file_type": 0,
+        "data_access_policy": 1,
+        "cd_time": 1747034900
+    },
+    "tiktok_m2_spark_landing_page.zip": {
+        "channel": "tiktok_m2_spark_landing_page",
+        "package_id": 583292560,
+        "file_type": 0,
+        "data_access_policy": 1,
+        "cd_time": 1752225146
+    },
+    "tiktok_ecommerce_search_fyp_card.zip": {
+        "channel": "tiktok_ecommerce_search_fyp_card",
+        "package_id": 874192573,
+        "file_type": 0,
+        "data_access_policy": 1,
+        "cd_time": 1755660081
+    },
+    "tiktok_live_revenue_super_fan_privilege.zip": {
+        "channel": "tiktok_live_revenue_super_fan_privilege",
+        "package_id": 716271214,
+        "file_type": 0,
+        "data_access_policy": 1,
+        "cd_time": 1756959720
+    },
+    "tiktok_live_tt_live_lynx_match_component_container.zip": {
+        "channel": "tiktok_live_tt_live_lynx_match_component_container",
+        "package_id": 1064223297,
+        "file_type": 0,
+        "data_access_policy": 1,
+        "cd_time": 1774341714
+    },
+    "fe_search_card_lynx.zip": {
+        "channel": "fe_search_card_lynx",
+        "package_id": 1078965478,
+        "file_type": 0,
+        "data_access_policy": 1,
+        "cd_time": 1781396256
+    }
+}

@@ -1,0 +1,40 @@
+{
+  "config": [
+    {
+      "id": "should_run",
+      "filters": [
+        {
+          "name": "nuj_revamp_client_ab",
+          "operator": "in",
+          "value": "2,3",
+          "result": "run"
+        },
+        {
+          "name": "nuj_revamp_us_eu_enable",
+          "operator": "in",
+          "value": "1",
+          "result": "run"
+        }
+      ],
+      "fallback_result": "not_run"
+    },
+    {
+      "id": "text_alignment_style",
+      "filters": [
+        {
+          "name": "nuj_revamp_client_ab",
+          "operator": "in",
+          "value": "3",
+          "result": "center"
+        },
+        {
+          "name": "nuj_revamp_us_eu_enable",
+          "operator": "in",
+          "value": "1",
+          "result": "left"
+        }
+      ],
+      "fallback_result": "left"
+    }
+  ]
+}

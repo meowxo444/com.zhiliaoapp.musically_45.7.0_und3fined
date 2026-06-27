@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>imessage_search_follower_count</key>
+    <dict>
+      <key>NSStringLocalizedFormatKey</key>
+      <string>%#@format_key@</string>
+      <key>format_key</key>
+      <dict>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>one</key>
+        <string>עוקב %@</string>
+        <key>two</key>
+        <string>‏%@ עוקבים</string>
+        <key>many</key>
+        <string>‏%@ עוקבים</string>
+        <key>other</key>
+        <string>‏%@ עוקבים</string>
+      </dict>
+    </dict>
+	<key>imessage_search_video_count</key>
+    <dict>
+      <key>NSStringLocalizedFormatKey</key>
+      <string>%#@format_key@</string>
+      <key>format_key</key>
+      <dict>
+        <key>NSStringFormatSpecTypeKey</key>
+        <string>NSStringPluralRuleType</string>
+        <key>one</key>
+        <string>סרטון %d</string>
+        <key>two</key>
+        <string>‏%d סרטונים</string>
+        <key>many</key>
+        <string>‏%d סרטונים</string>
+        <key>other</key>
+        <string>‏%d סרטונים</string>
+      </dict>
+    </dict>
+</dict>
+</plist>
